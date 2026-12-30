@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /
 
-# Replace YOUR-DOMAIN.com with the real domain before publishing
-Sitemap: https://YOUR-DOMAIN.com/sitemap.xml
+Sitemap: https://manjitc5545.github.io/lpu-distance-education-samrala/sitemap.xml
+
+
